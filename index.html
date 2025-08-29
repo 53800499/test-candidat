@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Test technique — Candidat</title>
+  <style>
+    body{font-family: system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial,sans-serif;line-height:1.5;margin:0;background:#f7f7f7;color:#222}
+    header{background:#fff;border-bottom:1px solid #e5e5e5;padding:20px;position:sticky;top:0}
+    main{max-width:900px;margin:24px auto;padding:0 16px}
+    .card{background:#fff;border:1px solid #e5e5e5;border-radius:12px;padding:20px;margin:16px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+    a.button{display:inline-block;padding:10px 14px;border:1px solid #ddd;border-radius:8px;text-decoration:none}
+    footer{color:#666;text-align:center;padding:32px}
+    .pill{font-size:12px;border:1px solid #ddd;border-radius:999px;padding:4px 8px;margin-right:6px}
+    .grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    label{display:block;margin:.5rem 0 .25rem}
+    input,textarea{width:100%;padding:.6rem;border:1px solid #ccc;border-radius:8px}
+  </style>
+</head>
+<body>
+<header>
+  <strong>Test technique — Développeur Web</strong>
+</header>
+<main>
+  <section class="card">
+    <h2>Bienvenue 👋</h2>
+    <p>Ce test évalue vos compétences en <strong>HTML, CSS, JavaScript, PHP, SQL, Blade, reactjs et Git</strong>. Temps conseillé : 90–120 min.</p>
+    <div>
+      <span class="pill">HTML/CSS</span>
+      <span class="pill">JavaScript</span>
+      <span class="pill">PHP</span>
+      <span class="pill">SQL</span>
+      <span class="pill">Blade</span>
+	<span class="pill">Reactjs</span>
+      <span class="pill">Git</span>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <h3>01 — HTML/CSS (UI Card)</h3>
+      <p>Reproduisez une carte produit responsive.</p>
+      <a class="button" href="exercises/01-ui-card/README.md">Voir l'énoncé</a>
+    </div>
+    <div class="card">
+      <h3>02 — JavaScript (Formulaire)</h3>
+      <p>Validez un formulaire et mettez à jour le DOM.</p>
+      <a class="button" href="exercises/02-js-form/index.html">Lancer</a>
+    </div>
+    <div class="card">
+      <h3>03 — PHP (Mini API)</h3>
+      <p>Exposez un endpoint JSON filtrable.</p>
+      <a class="button" href="exercises/03-php-api/README.md">Voir l'énoncé</a>
+    </div>
+    <div class="card">
+      <h3>04 — SQL</h3>
+      <p>Écrivez des requêtes sur un schéma e‑commerce.</p>
+      <a class="button" href="exercises/04-sql/README.md">Voir l'énoncé</a>
+    </div>
+    <div class="card">
+      <h3>05 — Blade (Laravel)</h3>
+      <p>Créez un layout et un composant carte produit.</p>
+      <a class="button" href="exercises/05-blade/README.md">Voir l'énoncé</a>
+    </div>
+ <div class="card">
+      <h3>06 — Reactjs (Typescript)</h3>
+      <p>Créez un formulaire intélligent avec validation strict.</p>
+      <a class="button" href="exercises/06-reactjs/README.md">Voir l'énoncé</a>
+    </div>
+
+  </section>
+
+  <section class="card">
+    <h3>Identité du candidat</h3>
+    <form method="POST" action="submit.php">
+      <label>Nom et prénom</label>
+      <input name="name" required>
+      <label>Email</label>
+      <input name="email" type="email" required>
+      <label>URL du dépôt Git (privé)</label>
+      <input name="repo" placeholder="https://...">
+      <label>Message (optionnel)</label>
+      <textarea name="message" rows="4"></textarea>
+      <div style="margin-top:12px">
+        <button type="submit">Soumettre</button>
+      </div>
+    </form>
+    <p style="font-size:12px;color:#666">Si vous n’avez pas de PHP, envoyez les infos par email.</p>
+  </section>
+</main>
+<footer>© {datetime.date.today().year} — Test candidat</footer>
+</body>
+</html>

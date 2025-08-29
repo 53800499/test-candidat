@@ -1,0 +1,38 @@
+/* Votre CSS ici */
+/* .body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+} */
+.image{
+    width: 100%;
+    }
+.card {
+  width: 360px;
+  border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.button-banier{
+
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 16px;
+}
+.button-banier:hover {
+    background-color: #0056b2;
+}
+.button-banier:disabled {
+    background-color: #004080;
+}
+.title{
+    font-size: 18px;
+    margin: 16px;
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Phone Case Clear",
+    "price": 14.9
+  },
+  {
+    "id": 2,
+    "name": "USB-C Cable 2m",
+    "price": 9.9
+  },
+  {
+    "id": 3,
+    "name": "Wireless Charger",
+    "price": 29.9
+  },
+  {
+    "id": 4,
+    "name": "Screen Protector",
+    "price": 7.5
+  },
+  {
+    "id": 5,
+    "name": "Power Bank 10k",
+    "price": 24.0
+  },
+  {
+    "id": 6,
+    "name": "Earbuds Basic",
+    "price": 19.0
+  }
+]
